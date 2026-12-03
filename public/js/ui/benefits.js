@@ -1,4 +1,4 @@
-import { BENEFITS } from '../config.js';
+import { BENEFITS } from '../config.js?v=6b57a61de6';
 
 export function renderBenefits(container) {
   if (!container) return;

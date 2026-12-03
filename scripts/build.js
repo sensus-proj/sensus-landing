@@ -1,9 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createVersioner } from './asset-version.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const root = path.join(__dirname, '..');
+const versioner = createVersioner(path.join(root, 'public'));
 const partialsDir = path.join(root, 'partials');
 const headerPartial = fs.readFileSync(path.join(partialsDir, 'header.html'), 'utf8');
 const footerPartial = fs.readFileSync(path.join(partialsDir, 'footer.html'), 'utf8');
@@ -46,6 +48,7 @@ for (const p of pages) {
   html = inject(html, 'header', adjust(headerPartial, prefix));
   html = inject(html, 'footer', adjust(footerPartial, prefix));
   html = inject(html, 'social', socialPartial);
+  html = versioner.versionHtml(html, full);
   fs.writeFileSync(full, html);
   console.log('Built', p.file);
 }

@@ -1,6 +1,6 @@
-import { validateContactForm } from '../utils/validators.js';
-import { sendContactMessage } from '../services/contactService.js';
-import { trackEvent } from '../services/analytics.js';
+import { validateContactForm } from '../utils/validators.js?v=d25274fff5';
+import { sendContactMessage } from '../services/contactService.js?v=21ac942a4a';
+import { trackEvent } from '../services/analytics.js?v=32e3c14f79';
 
 export function initContactForm(form) {
   if (!form) return;

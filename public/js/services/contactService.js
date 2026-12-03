@@ -1,4 +1,4 @@
-import { CONTACT_ENDPOINT, CONTACT_SUBJECT } from '../config.js';
+import { CONTACT_ENDPOINT, CONTACT_SUBJECT } from '../config.js?v=6b57a61de6';
 
 export async function sendContactMessage(payload) {
   if (!CONTACT_ENDPOINT || CONTACT_ENDPOINT.includes('your-form-id')) {

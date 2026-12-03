@@ -1,4 +1,4 @@
-import { STORE_LINKS } from '../config.js';
+import { STORE_LINKS } from '../config.js?v=6b57a61de6';
 
 export function renderStoreButtons(container) {
   if (!container) return;
