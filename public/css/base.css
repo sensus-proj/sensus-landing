@@ -19,6 +19,7 @@ body {
   font-weight: var(--font-body-weight);
   color: var(--color-text-main);
   background-color: var(--color-bg);
+  min-height: 100vh;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
